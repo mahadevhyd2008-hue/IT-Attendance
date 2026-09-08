@@ -105,11 +105,6 @@ const data = [
         "Name": "Ishitha Reddy Yeruva"
     },
     {
-        "Id": "25911A1222",
-        "Section": "IT-A",
-        "Name": "Kavali Vishal"
-    },
-    {
         "Id": "25911A1223",
         "Section": "IT-A",
         "Name": "KONDA VENKATA SHIVA KUMAR"
@@ -153,11 +148,6 @@ const data = [
         "Id": "25911A1231",
         "Section": "IT-A",
         "Name": "Lakkam Dinesh Kumar"
-    },
-    {
-        "Id": "25911A1232",
-        "Section": "IT-A",
-        "Name": "Mamidi Bharath"
     },
     {
         "Id": "25911A1233",
@@ -239,11 +229,7 @@ const data = [
         "Section": "IT-A",
         "Name": "SAANAM RITHU"
     },
-    {
-        "Id": "25911A1250",
-        "Section": "IT-A",
-        "Name": "SABHAVATH VENKAT TEJA"
-    },
+
     {
         "Id": "25911A1252",
         "Section": "IT-A",
@@ -348,6 +334,11 @@ const data = [
         "Id": "24911A1236",
         "Section": "IT-A",
         "Name": "MADIRE SAI KRISHNA"
+    },
+     {
+        "Id": "24911A1244",
+        "Section": "IT-A",
+        "Name": "P.Karthik"
     },
     {
         "Id": "25911A1266",
@@ -743,11 +734,6 @@ const data = [
         "Id": "25911A12E0",
         "Section": "IT-C",
         "Name": "DHARMANA AKSHAYA"
-    },
-    {
-        "Id": "25911A12E1",
-        "Section": "IT-C",
-        "Name": "Ekky Stephen"
     },
     {
         "Id": "25911A12E2",
